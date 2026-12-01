@@ -1,16 +1,17 @@
-## Hi there 👋
+# Joseph Harrow
 
-<!--
-**Joseph-Harrow/Joseph-Harrow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD in Mathematics, University of Kent 2026 · Learning Backend with JavaScript, and further problem solving in Python.
 
-Here are some ideas to get you started:
+Commited to learning new skills and demonstrating through projects. Looking for new-grad roles to apply skills starting in 2027.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Highlighted Repositories**
+
+- [OSRS-Profile-Page](https://github.com/Joseph-Harrow/OSRS-Profile-Page) — Simple backend project in JavaScript with a server in Node used to deliver information on OSRS game accounts between TempleOSRS's API and a page.
+- [Connect4](https://github.com/Joseph-Harrow/Connect4) — Ongoing practice project of a Connect Four game, built up from basic command line version in Python to an interactive HTML page using JavaScript.
+- [PythonDataSkills](https://github.com/Joseph-Harrow/PythonDataSkills) — Archive of smaller Python programs from machine learning study, including *pandas* library DataFrame use and *sk-learn* regression modelling.
+
+**Currently learning** 
+- **JavaScript**: Express.js back-end development and connecting servers to databases
+- **Python**: Simple supervised machine learning (K-Nearest Neighbours, Naive Bayes), with the aim of implementing a proper computer opponent to Connect4 project.
+
+**Reach me** — [LinkedIn](https://www.linkedin.com/in/joseph-harrow-71855b44a/) · [email](joe.harrow99@gmail.com)
