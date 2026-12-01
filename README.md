@@ -14,4 +14,4 @@ Commited to learning new skills and demonstrating through projects. Looking for 
 - **JavaScript**: Express.js back-end development and connecting servers to databases
 - **Python**: Simple supervised machine learning (K-Nearest Neighbours, Naive Bayes), with the aim of implementing a proper computer opponent to Connect4 project.
 
-**Reach me** — [LinkedIn](https://www.linkedin.com/in/joseph-harrow-71855b44a/) · [email](joe.harrow99@gmail.com)
+**Reach me** — [LinkedIn](https://www.linkedin.com/in/joseph-harrow-71855b44a/) · joe.harrow99@gmail.com
