@@ -8,10 +8,10 @@ Commited to learning new skills and demonstrating through projects. Looking for 
 
 - [OSRS-Profile-Page](https://github.com/Joseph-Harrow/OSRS-Profile-Page) — Simple backend project in JavaScript with a server in Node used to deliver information on OSRS game accounts between TempleOSRS's API and a page.
 - [Connect4](https://github.com/Joseph-Harrow/Connect4) — Ongoing practice project of a Connect Four game, built up from basic command line version in Python to an interactive HTML page using JavaScript.
-- [PythonDataSkills](https://github.com/Joseph-Harrow/PythonDataSkills) — Archive of smaller Python programs from machine learning study, including *pandas* library DataFrame use and *sk-learn* regression modelling.
+- [PythonDataSkills](https://github.com/Joseph-Harrow/PythonDataSkills) — Archive of Python programs from machine learning study, including *pandas* library DataFrame use and *sk-learn* regression modelling.
 
 **Currently learning** 
-- **JavaScript**: Express.js back-end development and connecting servers to databases
 - **Python**: Simple supervised machine learning (K-Nearest Neighbours, Naive Bayes), with the aim of implementing a proper computer opponent to Connect4 project.
+- **JavaScript**: Express.js back-end development and connecting servers to databases
 
 **Reach me** — [LinkedIn](https://www.linkedin.com/in/joseph-harrow-71855b44a/) · joe.harrow99@gmail.com
