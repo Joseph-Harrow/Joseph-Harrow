@@ -9,7 +9,7 @@ Commited to learning new skills and demonstrating through projects. Looking for 
 - [OptionsPricing](https://github.com/Joseph-Harrow/OptionsPricing) — An options pricing python package currently containing a simple Black-Scholes model implementation.
 - [OSRS-Profile-Page](https://github.com/Joseph-Harrow/OSRS-Profile-Page) — Simple backend project in JavaScript with a server in Node used to deliver information on OSRS game accounts between TempleOSRS's API and a page.
 - [Connect4](https://github.com/Joseph-Harrow/Connect4) — Ongoing practice project of a Connect Four game, including an interactive HTML page version using JavaScript and a command line Python version with a minimax decision algorithm opponent.
-- [PythonDataSkills](https://github.com/Joseph-Harrow/PythonDataSkills) — Archive of Python programs from machine learning study, including *pandas* library DataFrame use and *sk-learn* regression modelling.
+- [PythonDataSkills](https://github.com/Joseph-Harrow/PythonDataSkills) — Archive of Python programs from machine learning study, including *pandas* library DataFrame, manual and *sk-learn* regression modelling, and K-Nearest Neighbors classifying.
 
 **Currently learning** 
 - **Python**: Simple supervised machine learning (K-Nearest Neighbours, Naive Bayes), with the aim of implementing a proper computer opponent to Connect4 project.
