@@ -1,6 +1,6 @@
 # Joseph Harrow
 
-PhD in Mathematics, University of Kent 2026 · Learning Backend with JavaScript, and further problem solving in Python.
+PhD in Mathematics, University of Kent 2026 · Learning Backend with JavaScript, and Simple Machine Learning in Python.
 
 Commited to learning new skills and demonstrating through projects. Looking for new-grad roles to apply skills starting in 2027.
 
