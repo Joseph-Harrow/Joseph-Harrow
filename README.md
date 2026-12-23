@@ -6,7 +6,7 @@ Commited to learning new skills and demonstrating through projects. Looking for 
 
 **Highlighted Repositories**
 
-- [OptionsPricing](https://github.com/Joseph-Harrow/OptionsPricing) — An options pricing Python package currently containing a simple Black-Scholes model implementation and analytical Greeks calculator, with extensive unit testing.
+- [OptionsPricing](https://github.com/Joseph-Harrow/OptionsPricing) — An options pricing Python package currently containing a simple Black-Scholes model implementation, and both analytic and numerical Greeks calculators, all with extensive unit testing and error analysis on the numerical differentiation.
 - [Connect4](https://github.com/Joseph-Harrow/Connect4) — Project based on a Connect Four game, including a Python version with a minimax decision algorithm and analysis of different evaluator functions, and an interactive HTML page version using JavaScript.
 - [OSRS-Profile-Page](https://github.com/Joseph-Harrow/OSRS-Profile-Page) — Simple backend project in JavaScript with a server in Node.js used to deliver information on OSRS game accounts between TempleOSRS's API and a HTML page.
 - [PythonDataSkills](https://github.com/Joseph-Harrow/PythonDataSkills) — Archive of Python programs from machine learning study, including *pandas* library DataFrame use, manual and *sk-learn* regression modelling, and K-Nearest Neighbors classifying.
